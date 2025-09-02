@@ -1,0 +1,10 @@
+Package: desktoppet
+Version: 1.0.0
+Architecture: all
+Maintainer: andy64lolxd
+Description: A cute desktop pet application
+ A desktop pet that walks around your screen and can be customized
+ with different animations and behaviors.
+Depends: python3, python3-tk
+Priority: optional
+Section: utils

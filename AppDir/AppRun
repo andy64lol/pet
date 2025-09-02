@@ -1,0 +1,10 @@
+#!/bin/bash
+
+# Get the directory where the AppImage is mounted
+APPDIR="${APPDIR:-"$(dirname "$(readlink -f "$0")")"}"
+export PATH="${APPDIR}/usr/bin:${PATH}"
+export LD_LIBRARY_PATH="${APPDIR}/usr/lib:${LD_LIBRARY_PATH}"
+export XDG_DATA_DIRS="${APPDIR}/usr/share:${XDG_DATA_DIRS}"
+
+# Run the application
+exec "${APPDIR}/usr/bin/python3" "${APPDIR}/usr/share/desktoppet/pet.py" "$@"

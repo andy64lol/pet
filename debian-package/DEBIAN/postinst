@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+# Create symlink for the main executable
+if [ "$1" = "configure" ]; then
+    chmod +x /usr/local/share/desktoppet/DesktopPet.sh
+    update-desktop-database
+fi

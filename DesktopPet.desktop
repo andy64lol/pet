@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Desktop Pet
+Comment=A cute desktop pet made on cats.
+Exec=/home/andy64lolxd/pet/DesktopPet.sh
+Icon=icon.gif
+Terminal=false
+Categories=Utility;Game;

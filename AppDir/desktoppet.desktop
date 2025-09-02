@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Desktop Pet
+Comment=A cute desktop pet
+Exec=desktoppet
+Icon=desktoppet
+Terminal=false
+Categories=Utility;Game;
